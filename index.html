@@ -1,0 +1,385 @@
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>First Day</title>
+    <link rel="stylesheet" href="styles.css">
+
+    <!-- to add the google  font -->
+    <link href="https://fonts.cdnfonts.com/css/sister-morphine" rel="stylesheet">
+
+    <script src="https://kit.fontawesome.com/d047bd1d55.js" crossorigin="anonymous"></script>
+
+    <link rel="icon" href="data:image/jpeg;base64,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
+        CIiD/2Q==">
+</head>
+
+
+<body style="background-color: peachpuff;">
+
+    <i class="fa-solid fa-circle-user"></i>
+    <h1>Today Learnings </h1>
+    <hr>
+    <h1>Day 1 (March 2)</h1>
+    <h3>1.Blockquote tag</h3>
+    <blockquote> Large or small screens, and resized windows will create different
+        results.
+    </blockquote>
+    <h3>2.Pre Tag</h3>
+    <blockquote>The content in the pre tag becomes same as we typed in the code.</blockquote>
+
+    <h3>3.Formatting Tag</h3>
+    <blockquote>
+        <pre>
+    b,strong for bold 
+    i,em for italic
+    small for small text
+    ins for underline the text 
+    sub,sup for subscripting and superscripting
+      </pre>
+    </blockquote>
+
+    <h3>4.Quotes and Cites</h3>
+    <blockquote>
+        <pre> q - Defines a short inline quotation (quotation)
+cite - Defines the title of a work (like italian)
+abbr  - Defines an abbreviation or acronym (to show the abbr words when hover)
+#Abbr Ex: <abbr title="World Wide Web">WWW</abbr> 
+blockquote - Defines a section that is quoted from another source (to write like an essay)
+address - Defines contact information for the author/owner of a document
+<h4>#Adress Ex:<address>
+  Written by Gowri <br>
+  Email: gowri@email.com <br>
+  Chennai, India 
+</address></h4>
+bdo- Defines the text direction
+<h4>#bdo Ex: <bdo dir="rtl">GOWRI</bdo> </h4> </pre>
+    </blockquote>
+    <hr>
+
+    <!-- css position for sticky -->
+    <div class="sticky">This is sticky content ;</div>
+
+    <h1>Day 2 (March 3)</h1>
+    <h3>1.Comments</h3>
+    <p>To comment a para -- Use Control + Backslash (Ctrl,/) </p>
+
+    <h3>2.Links</h3>
+    <p>Use (a) tag to represent the links...and open the link in new tab using (_Blank) attribute as target.</p>
+    <h4>#Link Ex:<a href="https://www.google.com/" target="_blank">GOOGLE</a></h4>
+
+    <h3>3.Img,Mp3,Mp4</h3>
+    <p>#Image Ex:</p>
+    <img src="data:image/jpeg;base64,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"
+        alt="">
+
+
+    <p>Use<q>controls , muted , loop </q> attributes for run and control the mp3 and mp4</p>
+    <p>#Video Ex</p>
+    <video src="./vid1.mp4" height="400px" width="500px" controls unmuted loop></video>
+    <br>
+    <p>#Audio Ex</p>
+    <audio src="./ringtone.mp3" controls muted loop></audio>
+
+    <h3>4.Tables</h3>
+    <p>We can use (-- shift+alt+downarrow) to multiply the tags like td*7 for 7 times of td tag in HTML</p>
+
+    <p>We should create the tables by @table tag -- @tr tag -- @th tags / @td tags</p>
+    <h4>#Table Ex: </h4>
+    <h2>Table1</h2>
+    <table border="2px">
+        <tr>
+            <th>Class</th>
+            <th>Place</th>
+            <th>Course</th>
+            <th>Time</th>
+        </tr>
+
+        <tr>
+            <td>IT</td>
+            <td>Chennai</td>
+            <td>MERN FSD</td>
+            <td>Eve 4'o Clock</td>
+        </tr>
+
+        <tr>
+            <td>Designs</td>
+            <td>Tanjore</td>
+            <td>Designing</td>
+            <td>Mrg 10'o Clock</td>
+        </tr>
+
+        <tr>
+            <td>Food Tech</td>
+            <td>Chennai</td>
+            <td>Arts</td>
+            <td>Mrg 9'o Clock</td>
+        </tr>
+    </table>
+    <br>
+    <h2>Table2</h2>
+    <table border="2px" style="border-collapse: collapse;">
+        <tr>
+            <th>Schedules</th>
+            <th>Part1</th>
+            <th>Part2</th>
+            <th>Part3</th>
+        </tr>
+        <tr>
+            <th>Morning</th>
+            <td>Tea</td>
+            <td>Coffe</td>
+            <td>Breakfast</td>
+        </tr>
+        <tr>
+            <th>Afternoon</th>
+            <td>Lunch</td>
+            <td>Meals</td>
+            <td>Icecream</td>
+        </tr>
+        <tr>
+            <th>Evening</th>
+            <td>Snacks</td>
+            <td>Tea</td>
+            <td>Dinner</td>
+        </tr>
+    </table>
+    <br>
+
+    <h2>Table3</h2>
+    <table border="10px">
+        <tr>
+            <th colspan="3">Numeric Numbers Names </th>
+        </tr>
+        <tr>
+            <td>1</td>
+            <td>One</td>
+            <td>Ek</td>
+        </tr>
+        <tr>
+            <td>2</td>
+            <td>Two</td>
+            <td>Dho</td>
+        </tr>
+        <tr>
+            <td>3</td>
+            <td>Three</td>
+            <td>Theen</td>
+        </tr>
+        <tr>
+            <td>4</td>
+            <td>Four</td>
+            <td>Char</td>
+        </tr>
+
+    </table>
+
+    <h3>5.Iframes</h3>
+    <p>Used to Drag a another webpage into our webpage</p>
+
+    <iframe src="https://www.youtube.com/" frameborder="0" title="Youtube"></iframe>
+
+    <hr>
+
+    <h1>Day 3 (March 4)</h1>
+
+    <h3>1.Favicon</h3>
+    <p>To Use a icon for our website on the top -- use favicon</p>
+    <h4>#Favicon Ex:</h4>
+    <blockquote>See the top of the website</blockquote> <br>
+
+    <h3>2.Form Tag</h3>
+    <p>Like the table tag , Form tag contains @label and @input tag</p>
+    <h4>#Form Ex:</h4>
+
+
+    <form action="">
+        <h4>#1 Ex</h4>
+        <label for="">Name:</label> <input type="text"> <br><br>
+        <label for="">Address</label> <textarea name="" id=""></textarea> <br><br>
+        <label for="">Any one:</label>
+        <input name="q" type="radio">
+        <input name="q" type="radio">
+        <input name="q" type="radio">
+        <p>From above <ins> "name"</ins> attribute can use for these type of click any one option</p>
+
+        <h4>#2 Ex</h4>
+        <input type="text" required>
+        <button type="submit">Submit</button>
+        <p>To Mandatory fill up use "Required" , so that the form will submit </p>
+
+        <h3>3.Ordered List, Unordered List ,Description list</h3>
+        <h4>#Ex 1 (ol)</h4>
+        <ol>
+            <li>Ant</li>
+            <li>Bee</li>
+            <li>Moth</li>
+        </ol>
+
+        <h4>#Ex 2 (ul)</h4>
+
+        <ul>
+            <li>After</li>
+            <li>Before</li>
+            <li>Now</li>
+        </ul>
+
+        <h4>#Ex 3 (dl)</h4>
+        <dl>
+            <dt>Title 0 in (dt)</dt>
+            <dd>Describe 0 in (dd)</dd>
+
+            <dt>Title 1 in (dt)</dt>
+            <dd>Describe 2 in (dd)</dd>
+
+            <dt>Title 2 in (dt)</dt>
+            <dd>Describe 2 in (dd)</dd>
+        </dl>
+
+    </form>
+    <hr>
+
+    <h1>Day 4 (March 16)</h1>
+    <H3>CSS (CASCADING STYLE SHEET)</H3>
+
+    <h1>Day 5 (March 16)</h1>
+    <h3>1.Text</h3>
+
+    <div class="today">
+        Today class with text styles
+        Lorem ipsum dolor sit amet consectetur adipisicing elit. Omnis, cum atque modi cumque id sequi tenetur
+        consequatur? Aliquid, exercitationem e
+        aque provident perspiciatis quas repellat consequatur tempore hic, minus explicabo eius. Lorem ipsum dolor sit
+        amet consectetur adipisicing elit. Exercitationem debitis dolorum odit non id? Praesentium rerum laborum odit
+        sint animi voluptate repudiandae. Ullam, cum. Ipsa odit aut fuga odio voluptatibus! Lorem ipsum dolor sit amet
+        consectetur
+        adipisicing elit. Aliquid doloremque fugit reprehenderit minima deleniti. Ab ex blanditiis obcaecati i
+        nventore officia dignissimos laudantium dolorum, esse,
+        assumenda architecto recusandae nostrum quam dolorem.
+    </div>
+
+    <p>Image to small
+        <img class="yell" src="./yellowimg.jpg" alt="">
+    </p>
+
+    <ol>
+        <li>Text allign</li>
+        <h1 id="g">GOWRIMANO</h1>
+        <h1 id="s">SANJITHA</h1>
+
+        <h4>direction: rtl;
+            unicode-bidi: bidi-override; --->To change the dir of a word </h4>
+
+        <div class="ipsum">Lorem ipsum dolor sit amet consectetur adipisicing elit.
+            Debitis vitae amet illum aperiam. Suscipit impedit distinctio, iste sunt
+            repellendus voluptatum ad amet quod deserunt sapiente sed voluptas ullam rem. Unde.</div>
+
+        <li>Text Decoration</li>
+        <h1 class="y">Text Decoration -line,color,style</h1>
+        <h1 class="a">text-emphasis: open;</h1>
+        <h1 class="c">Text Transform -Capitalize </h1>
+        <h2 id="lor">Letter Spacing Letter SpacingLetter SpacingLetter SpacingLetter SpacingLetter SpacingLetter
+            SpacingLetter SpacingLetter SpacingLetter SpacingLetter SpacingLetter SpacingLetter SpacingLetter
+            SpacingLetter SpacingLetter SpacingLetter Spacing @ Line Height @Word spacing</h2>
+
+        <h1 class="shad">Text Shadow</h1>
+
+    </ol>
+
+    <h3>2.CSS Fonts</h3>
+    <h4>Ex:</h4>
+    <h1 class="font">FONTS EXAMPLE</h1>
+
+    <h3 class="gf">DIFFERENT FONT FROM GOOGLE</h3>
+
+    <h3>3.CSS max-width</h3>
+
+    <div class="di">This is gowri-- It taking only its reserved plave and responsive also.................by fit-content
+        @ </div>
+
+    <div class="divele"></div>
+    <div class="divel"></div>
+
+    <h3>4.CSS Positions</h3>
+
+    <div class="static">This is Static Position</div>
+
+    <div class="relative">This is Relative Position</div>
+    <!-- Doubt with relative inside abs box -->
+
+    <div class="rab">Relative for Absolute Box
+
+        <div class="ab">This is Absolute with that relative div Position</div>
+    </div>
+
+    <div class="fixed">
+        <p> This is a fixed div </p>
+        <h3>Gowri's 1st Website</h3>
+    </div>
+
+    <h3>5.CSS Float</h3>
+
+    <div class="float"><img src="./yellowimg.jpg" alt="">
+        <p>This is a normal div</p>
+    </div>
+
+    <div class="div1"></div>
+    <div class="div2"></div>
+
+    <h3>6.CSS 2D Transforms</h3>
+
+    <div class="trans">This is a translate div example</div>
+
+
+
+</body>
+
+
+</html>

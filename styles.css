@@ -1,0 +1,192 @@
+
+
+.today{
+    background-color: aquamarine;
+    color: red;
+     
+}
+#g{
+    color: brown;
+    text-align: center;
+
+}
+#s{
+    text-align: right;
+    color: aliceblue;
+    text-align-last: auto;
+    direction: rtl;
+    unicode-bidi: bidi-override;
+}
+.y{
+    text-decoration-line: overline underline;
+    text-decoration-color: orange;
+    text-decoration-style: wavy;
+}
+.a{
+    text-emphasis: open;
+}
+.a ,.c{
+    text-transform: capitalize;
+}
+#lor{
+    letter-spacing: 3px;
+    line-height: 50px;
+    word-spacing: 20px;
+    /* white-space: nowrap; */
+}
+.shad{
+    color: white;
+    text-shadow: 4px 4px 4px rgba(207, 43, 43, 0.562);
+   
+}
+.font{
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    font-style: italic;
+}
+.ipsum{
+    border: 2px solid black;
+    width: 400px;
+    text-align: justify;
+    padding: 10px;
+    margin: 10px;
+}
+.yell{
+    height: 15px;
+    width: 15px;
+    vertical-align: 4px;
+    /* text-align: right; */
+}
+@import url('https://fonts.cdnfonts.com/css/sister-morphine');
+.gf{
+     font-family: 'Sister Morphine', sans-serif;
+                                                
+}
+.di{
+    border: 2px solid black;
+    max-width: fit-content;
+}
+
+.divele{
+    background-color: rgb(98, 98, 128);
+    height: 50px;
+    width: 50%;
+    margin: auto;
+}
+
+
+.divel{
+    background-color: rgb(4, 4, 5);
+    height: 50px;
+    margin: auto;
+}
+
+.static{
+    border: 1px dashed darkcyan;
+    padding: 3px;
+    margin: 10px;
+    position: static;
+}
+
+.relative{
+    border: 2px ridge rgb(21, 29, 29);
+    padding: 3px;
+    left: 20px;
+    position: relative;
+}
+.rab{
+    position: relative;
+    width: 400px;
+    height: 400px;
+    border: 2px solid black;
+    margin: 5px;
+}
+
+.ab{
+    position: absolute;
+    width: auto;
+    height: auto;
+    text-align: justify;
+    border: 2px solid black;
+    margin: 2px;
+    right: 0;  
+    top: 200px; 
+}
+.fixed {
+  position: fixed;
+  display: flex;
+  flex-direction: column;
+
+  bottom: 0;
+  right: 0;
+  width: 100px;
+  height: 150px;
+  border: 3px solid #000000;
+  border-radius: 30px;
+  text-align: center ;
+  background-color: #53584c;
+  color: aliceblue;
+}
+.fixed p{
+     opacity: 50%;
+}
+
+.sticky{
+    position: sticky;
+    padding: 3px;
+    background-color: #3f4d2c;
+    color: aliceblue;
+    border: 2px ridge rgb(21, 29, 29);
+    top: 0;
+    text-align: center;
+}
+
+.float{
+    border: 1px dashed #3f4d2c;
+    padding: 20px;
+    height: 200px;
+}
+.float img{
+    float: left;
+    border-radius: 30px;
+    box-shadow: 20px 20px 10px gray;
+    
+}
+.float p{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 50px;
+}
+.div1 {
+  float: left;
+  width: 800px;
+  padding: 10px;
+  border: 3px solid green;
+}
+
+.div2 {
+  padding: 10px;
+  border: 3px solid red;
+  width: 500px;
+  height: 200px;
+  clear: right;
+
+}
+/* .div2{
+    clear: left;
+} */
+
+.trans{
+    background-color: #000000;
+    color: bisque;
+    /* height: 200px;
+    width: 200px; */
+   
+    
+}
+.trans:hover{
+    
+    position: relative;
+    transform: rotate(-10deg);
+    
+}
